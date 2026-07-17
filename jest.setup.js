@@ -1,0 +1,1 @@
+process.env.TAREFAS_ARQUIVO = "dados/tarefas_integracao.json";
